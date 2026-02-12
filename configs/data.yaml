@@ -1,0 +1,13 @@
+path: data/yolo
+train: images/train
+val: images/val
+test: images/test
+nc: 7
+names:
+- Angular Leafspot
+- Anthracnose Fruit Rot
+- Blossom Blight
+- Gray Mold
+- Leaf Spot
+- Powdery Mildew Fruit
+- Powdery Mildew Leaf

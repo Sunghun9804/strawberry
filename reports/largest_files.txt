@@ -1,0 +1,35 @@
+
+FullName                                                                   Length
+--------                                                                   ------
+D:\strawberry\artifacts\archive_20260212_161101.zip                     940355459
+D:\strawberry\yolo26n-seg.pt                                              6719965
+D:\strawberry\runs\segment\runs\segment\strawberry_mvp\weights\last.pt    6522838
+D:\strawberry\runs\segment\runs\segment\strawberry_mvp\weights\best.pt    6522838
+D:\strawberry\yolo26n.pt                                                  5544453
+D:\strawberry\data\yolo\labels\train.cache                                1881442
+D:\strawberry\artifacts\filelist_20260212_161101.txt                      1210219
+D:\strawberry\data\yolo\labels\test.cache                                  816034
+D:\strawberry\reports\filetree.txt                                         711013
+D:\strawberry\runs\segment\reports\test_eval\val_batch2_labels.jpg         623766
+D:\strawberry\runs\segment\reports\test_eval\val_batch1_pred.jpg           612164
+D:\strawberry\runs\segment\reports\test_eval\val_batch2_pred.jpg           610020
+D:\strawberry\runs\segment\reports\test_eval\val_batch1_labels.jpg         605075
+D:\strawberry\reports\tree.txt                                             513122
+D:\strawberry\runs\segment\runs\segment\strawberry_mvp\results.png         496482
+D:\strawberry\runs\segment\reports\test_eval\val_batch0_labels.jpg         482148
+D:\strawberry\runs\segment\reports\test_eval\val_batch0_pred.jpg           479382
+D:\strawberry\data\yolo\labels\val.cache                                   393005
+D:\strawberry\runs\segment\runs\segment\strawberry_mvp\BoxF1_curve.png     346780
+D:\strawberry\runs\segment\runs\segment\strawberry_mvp\MaskF1_curve.png    346028
+D:\strawberry\runs\segment\val\MaskF1_curve.png                            336403
+D:\strawberry\runs\segment\reports\test_eval\MaskF1_curve.png              336301
+D:\strawberry\runs\segment\val\BoxF1_curve.png                             335329
+D:\strawberry\runs\segment\reports\test_eval\BoxF1_curve.png               335174
+D:\strawberry\runs\segment\reports\test_eval\MaskP_curve.png               316824
+D:\strawberry\runs\segment\val\MaskP_curve.png                             316805
+D:\strawberry\runs\segment\reports\test_eval\BoxP_curve.png                314274
+D:\strawberry\runs\segment\val\BoxP_curve.png                              314241
+D:\strawberry\data\yolo\images\train\gray_mold119.jpg                      312787
+D:\strawberry\data\raw\train\gray_mold119.jpg                              312787
+
+

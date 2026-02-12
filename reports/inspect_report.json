@@ -1,0 +1,66 @@
+{
+  "raw": "D:\\strawberry\\data\\raw",
+  "splits": {
+    "test": {
+      "dir": "D:\\strawberry\\data\\raw\\test",
+      "n_images": 743,
+      "image_ext_counts": {
+        ".jpg": 743
+      },
+      "n_json": 743,
+      "image_json_stem_match_rate": 1.0,
+      "json_formats": {
+        "labelme": 50
+      },
+      "has_segmentation": true,
+      "label_counter_top20": [
+        [
+          "Angular Leafspot",
+          83
+        ]
+      ]
+    },
+    "train": {
+      "dir": "D:\\strawberry\\data\\raw\\train",
+      "n_images": 1450,
+      "image_ext_counts": {
+        ".jpg": 1450
+      },
+      "n_json": 1450,
+      "image_json_stem_match_rate": 1.0,
+      "json_formats": {
+        "labelme": 50
+      },
+      "has_segmentation": true,
+      "label_counter_top20": [
+        [
+          "Angular Leafspot",
+          73
+        ]
+      ]
+    },
+    "val": {
+      "dir": "D:\\strawberry\\data\\raw\\val",
+      "n_images": 307,
+      "image_ext_counts": {
+        ".jpg": 307
+      },
+      "n_json": 307,
+      "image_json_stem_match_rate": 1.0,
+      "json_formats": {
+        "labelme": 50
+      },
+      "has_segmentation": true,
+      "label_counter_top20": [
+        [
+          "Angular Leafspot",
+          52
+        ],
+        [
+          "Anthracnose Fruit Rot",
+          12
+        ]
+      ]
+    }
+  }
+}

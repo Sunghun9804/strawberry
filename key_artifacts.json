@@ -1,0 +1,50 @@
+{
+  "root": "D:\\strawberry",
+  "generated_at": "2026-02-12 14:46:51",
+  "latest_train_dirs": [],
+  "categories": {
+    "yolo_weights_best": [],
+    "yolo_weights_last": [],
+    "yolo_metrics_csv": [],
+    "yolo_args_yaml": [],
+    "yolo_plots_png": [],
+    "dataset_yaml": [
+      {
+        "path": "D:\\strawberry\\data\\yolo\\data.yaml",
+        "mtime": 1770868247.3798778,
+        "mtime_str": "2026-02-12 12:50:47",
+        "size": 225,
+        "size_str": "225B"
+      }
+    ],
+    "classes_or_labels_map": [
+      {
+        "path": "D:\\strawberry\\data\\yolo\\classes.json",
+        "mtime": 1770868247.3788805,
+        "mtime_str": "2026-02-12 12:50:47",
+        "size": 193,
+        "size_str": "193B"
+      }
+    ],
+    "inspection_reports": [
+      {
+        "path": "D:\\strawberry\\reports\\verify_summary.json",
+        "mtime": 1770868254.8388748,
+        "mtime_str": "2026-02-12 12:50:54",
+        "size": 662,
+        "size_str": "662B"
+      },
+      {
+        "path": "D:\\strawberry\\reports\\inspect_report.json",
+        "mtime": 1770868218.0384395,
+        "mtime_str": "2026-02-12 12:50:18",
+        "size": 1395,
+        "size_str": "1.4KB"
+      }
+    ],
+    "conversion_logs_reports": [],
+    "generic_logs": [],
+    "exported_models": [],
+    "custom_extra": []
+  }
+}

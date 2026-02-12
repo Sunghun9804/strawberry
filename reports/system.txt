@@ -1,0 +1,2 @@
+python 3.10.19 | packaged by Anaconda, Inc. | (main, Oct 21 2025, 16:41:31) [MSC v.1929 64 bit (AMD64)]
+platform Windows-10-10.0.19045-SP0

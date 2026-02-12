@@ -1,0 +1,74 @@
+﻿# --- OS / Editor ---
+.DS_Store
+Thumbs.db
+*.lnk
+
+.vscode/
+.idea/
+
+# --- Python ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pkl
+*.joblib
+*.log
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+
+# --- Conda / venv ---
+.venv/
+venv/
+env/
+.conda/
+*.conda
+
+# --- Environment secrets ---
+.env
+.env.*
+*.key
+kaggle.json
+
+# --- Data (usually too large / not redistributable) ---
+data/raw/
+data/yolo/images/
+data/yolo/labels/
+data/**/cache/
+*.zip
+*.7z
+*.tar
+*.tar.gz
+
+# Keep small config samples
+!data/yolo/data.yaml
+!data/yolo/classes.json
+
+# --- Training outputs ---
+runs/
+**/weights/
+**/*.pt
+**/*.onnx
+**/*.engine
+**/*.tflite
+
+# --- Reports policy: keep only lightweight summaries ---
+reports/**/pred_test/
+reports/**/test_eval/
+reports/**/*.png
+reports/**/*.jpg
+reports/**/*.jpeg
+reports/**/*.webp
+
+# Allow key text/json summaries
+!reports/*.txt
+!reports/*.json
+!reports/*.yml
+!reports/*.yaml
+!reports/*.csv
+
+# --- Ultralytics cache ---
+ultralytics/runs/
+wandb/
+mlruns/

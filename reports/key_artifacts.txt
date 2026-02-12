@@ -1,0 +1,37 @@
+﻿ROOT: D:\strawberry
+
+[LATEST YOLO TRAIN DIRS]
+- (none found under runs/**/train*)
+
+[yolo_weights_best]
+- (missing)
+
+[yolo_weights_last]
+- (missing)
+
+[yolo_metrics_csv]
+- (missing)
+
+[yolo_args_yaml]
+- (missing)
+
+[yolo_plots_png]
+- (missing)
+
+[dataset_yaml]
+- D:\strawberry\data\yolo\data.yaml  (mtime=2026-02-12 12:50:47, size=225B)
+
+[classes_or_labels_map]
+- D:\strawberry\data\yolo\classes.json  (mtime=2026-02-12 12:50:47, size=193B)
+
+[inspection_reports]
+- D:\strawberry\reports\verify_summary.json  (mtime=2026-02-12 12:50:54, size=662B)
+
+[conversion_logs_reports]
+- (missing)
+
+[generic_logs]
+- (missing)
+
+[exported_models]
+- (missing)

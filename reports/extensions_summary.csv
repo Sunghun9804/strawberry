@@ -1,0 +1,12 @@
+﻿extension,count,example1,example2,example3
+.jpg,6595,runs\segment\val\val_batch0_labels.jpg,runs\segment\val\val_batch0_pred.jpg,runs\segment\val\val_batch1_labels.jpg
+.json,3250,kaggle.json,key_artifacts.json,reports\inspect_report.json
+.txt,2519,key_artifacts.txt,requirements.txt,runs\segment\runs\segment\strawberry_demo\labels\angular_leafspot442.txt
+.png,31,runs\segment\val\BoxF1_curve.png,runs\segment\val\BoxPR_curve.png,runs\segment\val\BoxP_curve.png
+.py,8,00_inspect.py,01_convert_to_yolo_seg.py,02_verify.py
+.pt,4,yolo26n-seg.pt,yolo26n.pt,runs\segment\runs\segment\strawberry_mvp\weights\best.pt
+.cache,3,data\yolo\labels\test.cache,data\yolo\labels\train.cache,data\yolo\labels\val.cache
+.yaml,2,runs\segment\runs\segment\strawberry_mvp\args.yaml,data\yolo\data.yaml,
+.md,1,README.md,,
+.csv,1,runs\segment\runs\segment\strawberry_mvp\results.csv,,
+.yml,1,reports\environment.yml,,

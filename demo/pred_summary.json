@@ -1,0 +1,223 @@
+{
+  "weights": "runs\\segment\\runs\\segment\\strawberry_mvp\\weights\\best.pt",
+  "source": "demo\\in_images",
+  "n_images": 12,
+  "elapsed_sec": 1.2532384395599365,
+  "items": [
+    {
+      "path": "D:\\strawberry\\demo\\in_images\\angular_leafspot442.jpg",
+      "boxes": [
+        {
+          "cls": 0,
+          "conf": 0.8464582562446594
+        }
+      ],
+      "masks": {
+        "n": 1,
+        "h": 512,
+        "w": 512
+      }
+    },
+    {
+      "path": "D:\\strawberry\\demo\\in_images\\anthracnose_fruit_rot102.jpg",
+      "boxes": [],
+      "masks": null
+    },
+    {
+      "path": "D:\\strawberry\\demo\\in_images\\anthracnose_fruit_rot97.jpg",
+      "boxes": [
+        {
+          "cls": 1,
+          "conf": 0.9306505918502808
+        },
+        {
+          "cls": 1,
+          "conf": 0.5096977949142456
+        },
+        {
+          "cls": 1,
+          "conf": 0.3645082116127014
+        }
+      ],
+      "masks": {
+        "n": 3,
+        "h": 512,
+        "w": 512
+      }
+    },
+    {
+      "path": "D:\\strawberry\\demo\\in_images\\blossom_blight191.jpg",
+      "boxes": [
+        {
+          "cls": 2,
+          "conf": 0.8530778288841248
+        },
+        {
+          "cls": 2,
+          "conf": 0.6467934250831604
+        },
+        {
+          "cls": 2,
+          "conf": 0.27424705028533936
+        }
+      ],
+      "masks": {
+        "n": 3,
+        "h": 512,
+        "w": 512
+      }
+    },
+    {
+      "path": "D:\\strawberry\\demo\\in_images\\blossom_blight192.jpg",
+      "boxes": [
+        {
+          "cls": 2,
+          "conf": 0.8143274784088135
+        },
+        {
+          "cls": 2,
+          "conf": 0.478837251663208
+        },
+        {
+          "cls": 2,
+          "conf": 0.32294976711273193
+        }
+      ],
+      "masks": {
+        "n": 3,
+        "h": 512,
+        "w": 512
+      }
+    },
+    {
+      "path": "D:\\strawberry\\demo\\in_images\\gray_mold457.jpg",
+      "boxes": [
+        {
+          "cls": 3,
+          "conf": 0.8490822911262512
+        }
+      ],
+      "masks": {
+        "n": 1,
+        "h": 512,
+        "w": 512
+      }
+    },
+    {
+      "path": "D:\\strawberry\\demo\\in_images\\gray_mold482.jpg",
+      "boxes": [
+        {
+          "cls": 3,
+          "conf": 0.792383074760437
+        }
+      ],
+      "masks": {
+        "n": 1,
+        "h": 512,
+        "w": 512
+      }
+    },
+    {
+      "path": "D:\\strawberry\\demo\\in_images\\gray_mold532.jpg",
+      "boxes": [
+        {
+          "cls": 3,
+          "conf": 0.9231531620025635
+        },
+        {
+          "cls": 3,
+          "conf": 0.7538244128227234
+        }
+      ],
+      "masks": {
+        "n": 2,
+        "h": 512,
+        "w": 512
+      }
+    },
+    {
+      "path": "D:\\strawberry\\demo\\in_images\\gray_mold533.jpg",
+      "boxes": [
+        {
+          "cls": 3,
+          "conf": 0.7924365401268005
+        }
+      ],
+      "masks": {
+        "n": 1,
+        "h": 512,
+        "w": 512
+      }
+    },
+    {
+      "path": "D:\\strawberry\\demo\\in_images\\leaf_spot274.jpg",
+      "boxes": [
+        {
+          "cls": 4,
+          "conf": 0.9289117455482483
+        },
+        {
+          "cls": 4,
+          "conf": 0.9288507103919983
+        },
+        {
+          "cls": 4,
+          "conf": 0.9048300385475159
+        },
+        {
+          "cls": 4,
+          "conf": 0.6482961177825928
+        },
+        {
+          "cls": 4,
+          "conf": 0.5351006984710693
+        },
+        {
+          "cls": 4,
+          "conf": 0.37361353635787964
+        },
+        {
+          "cls": 4,
+          "conf": 0.3153018057346344
+        }
+      ],
+      "masks": {
+        "n": 7,
+        "h": 512,
+        "w": 512
+      }
+    },
+    {
+      "path": "D:\\strawberry\\demo\\in_images\\leaf_spot684.jpg",
+      "boxes": [
+        {
+          "cls": 4,
+          "conf": 0.7835917472839355
+        },
+        {
+          "cls": 4,
+          "conf": 0.36289292573928833
+        }
+      ],
+      "masks": {
+        "n": 2,
+        "h": 512,
+        "w": 512
+      }
+    },
+    {
+      "path": "D:\\strawberry\\demo\\in_images\\powdery_mildew_leaf425.jpg",
+      "boxes": [
+        {
+          "cls": 6,
+          "conf": 0.7991618514060974
+        }
+      ],
+      "masks": {
+        "n": 1,
+        "h": 512,
+        "w": 512
+      }
+    }
+  ]
+}

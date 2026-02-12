@@ -1,0 +1,111 @@
+{
+  "root": "D:\\strawberry",
+  "files_counted": 12415,
+  "full_suffix": false,
+  "include_sensitive": false,
+  "counts": [
+    {
+      "extension": ".jpg",
+      "count": 6595,
+      "examples": [
+        "runs\\segment\\val\\val_batch0_labels.jpg",
+        "runs\\segment\\val\\val_batch0_pred.jpg",
+        "runs\\segment\\val\\val_batch1_labels.jpg",
+        "runs\\segment\\val\\val_batch1_pred.jpg",
+        "runs\\segment\\val\\val_batch2_labels.jpg"
+      ]
+    },
+    {
+      "extension": ".json",
+      "count": 3250,
+      "examples": [
+        "kaggle.json",
+        "key_artifacts.json",
+        "reports\\inspect_report.json",
+        "reports\\key_artifacts.json",
+        "reports\\verify_summary.json"
+      ]
+    },
+    {
+      "extension": ".txt",
+      "count": 2519,
+      "examples": [
+        "key_artifacts.txt",
+        "requirements.txt",
+        "runs\\segment\\runs\\segment\\strawberry_demo\\labels\\angular_leafspot442.txt",
+        "runs\\segment\\runs\\segment\\strawberry_demo\\labels\\anthracnose_fruit_rot97.txt",
+        "runs\\segment\\runs\\segment\\strawberry_demo\\labels\\blossom_blight191.txt"
+      ]
+    },
+    {
+      "extension": ".png",
+      "count": 31,
+      "examples": [
+        "runs\\segment\\val\\BoxF1_curve.png",
+        "runs\\segment\\val\\BoxPR_curve.png",
+        "runs\\segment\\val\\BoxP_curve.png",
+        "runs\\segment\\val\\BoxR_curve.png",
+        "runs\\segment\\val\\confusion_matrix.png"
+      ]
+    },
+    {
+      "extension": ".py",
+      "count": 8,
+      "examples": [
+        "00_inspect.py",
+        "01_convert_to_yolo_seg.py",
+        "02_verify.py",
+        "03_train.py",
+        "04_predict.py"
+      ]
+    },
+    {
+      "extension": ".pt",
+      "count": 4,
+      "examples": [
+        "yolo26n-seg.pt",
+        "yolo26n.pt",
+        "runs\\segment\\runs\\segment\\strawberry_mvp\\weights\\best.pt",
+        "runs\\segment\\runs\\segment\\strawberry_mvp\\weights\\last.pt"
+      ]
+    },
+    {
+      "extension": ".cache",
+      "count": 3,
+      "examples": [
+        "data\\yolo\\labels\\test.cache",
+        "data\\yolo\\labels\\train.cache",
+        "data\\yolo\\labels\\val.cache"
+      ]
+    },
+    {
+      "extension": ".yaml",
+      "count": 2,
+      "examples": [
+        "runs\\segment\\runs\\segment\\strawberry_mvp\\args.yaml",
+        "data\\yolo\\data.yaml"
+      ]
+    },
+    {
+      "extension": ".md",
+      "count": 1,
+      "examples": [
+        "README.md"
+      ]
+    },
+    {
+      "extension": ".csv",
+      "count": 1,
+      "examples": [
+        "runs\\segment\\runs\\segment\\strawberry_mvp\\results.csv"
+      ]
+    },
+    {
+      "extension": ".yml",
+      "count": 1,
+      "examples": [
+        "reports\\environment.yml"
+      ]
+    }
+  ]
+}

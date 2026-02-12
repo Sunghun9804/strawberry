@@ -1,0 +1,29 @@
+Ultralytics 8.4.14  Python-3.10.19 torch-2.5.1 CUDA:0 (NVIDIA GeForce GTX 1060 3GB, 3072MiB)
+Setup complete  (4 CPUs, 16.0 GB RAM, 65.5/465.8 GB disk)
+
+OS                     Windows-10-10.0.19045-SP0
+Environment            Windows
+Python                 3.10.19
+Install                pip
+Path                   D:\conda_envs\strawberry\Lib\site-packages\ultralytics
+RAM                    15.96 GB
+Disk                   65.5/465.8 GB
+CPU                    Intel Core i5-6600 3.30GHz
+CPU count              4
+GPU                    NVIDIA GeForce GTX 1060 3GB, 3072MiB
+GPU count              1
+CUDA                   11.8
+
+numpy                   2.0.1>=1.23.0
+matplotlib              3.10.8>=3.3.0
+opencv-python           4.13.0.92>=4.6.0
+pillow                  11.1.0>=7.1.2
+pyyaml                  6.0.3>=5.3.1
+requests                2.32.5>=2.23.0
+scipy                   1.15.3>=1.4.1
+torch                   2.5.1>=1.8.0
+torch                   2.5.1!=2.4.0,>=1.8.0; sys_platform == "win32"
+torchvision             0.20.1>=0.9.0
+psutil                  7.2.2>=5.8.0
+polars                  1.38.1>=0.20.0
+ultralytics-thop        2.0.18>=2.0.18

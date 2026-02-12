@@ -1,0 +1,4 @@
+ultralytics 8.4.14
+torch 2.5.1
+cuda True
+cuda_name NVIDIA GeForce GTX 1060 3GB

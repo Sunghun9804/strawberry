@@ -1,0 +1,32 @@
+{
+  "ok": true,
+  "nc": 7,
+  "classes": [
+    "Angular Leafspot",
+    "Anthracnose Fruit Rot",
+    "Blossom Blight",
+    "Gray Mold",
+    "Leaf Spot",
+    "Powdery Mildew Fruit",
+    "Powdery Mildew Leaf"
+  ],
+  "stats": {
+    "train": {
+      "n_images": 1450,
+      "n_missing_label": 0,
+      "n_bad_lines": 0
+    },
+    "val": {
+      "n_images": 307,
+      "n_missing_label": 0,
+      "n_bad_lines": 0
+    },
+    "test": {
+      "n_images": 743,
+      "n_missing_label": 0,
+      "n_bad_lines": 0
+    }
+  },
+  "errors_top50": [],
+  "next": "ok면 03_train.py 실행, 아니면 errors_top50부터 원인 제거 후 재실행"
+}
